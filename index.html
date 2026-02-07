@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculator</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="src/main.css" />
+    <script type="module" src="src/main.ts" defer></script>
+  </head>
+  <body class="min-h-svh grid">
+    <main class="grid place-items-center bg-[linear-gradient(120deg,#e0c3fc_0%,#8ec5fc_100%)] text-slate-600">
+      <section class="w-11/12 md:w-full flex flex-col gap-6 max-w-90 rounded-[40px] bg-white/20 backdrop-blur-2xl shadow-[0_20px_40px_rgba(0,0,0,0.1)] border border-white/30 p-6">
+        <div class="flex flex-col items-end justify-end space-y-2 px-2 pt-4 mb-2">
+          <span class="text-slate-500 text-lg font-medium">6000<span class="text-blue-500">/</span>2<span class="text-blue-500">+</span>3227<span class="text-blue-500">*</span>2</span>
+          <h1 class="text-5xl font-bold text-slate-800 tracking-tight">=12,454</h1>
+        </div>
+
+        <div class="grid grid-cols-4 gap-4" id="calculator">
+          <button
+            class="h-16 rounded-2xl bg-sky-100/40 hover:bg-sky-100/60 text-sky-600 text-xl shadow-sm border border-white/50 backdrop-blur-md transition-transform active:scale-95"
+            data-action="clear">
+            Ac
+          </button>
+
+          <button
+            class="h-16 rounded-2xl bg-sky-100/40 hover:bg-sky-100/60 text-sky-600 text-xl shadow-sm border border-white/50 backdrop-blur-md transition-transform active:scale-95"
+            data-action="delete">
+            <img src="/backspace_icon.svg" alt="backspace icon" class="mx-auto pointer-events-none" />
+          </button>
+
+          <button
+            class="h-16 rounded-2xl bg-blue-100/30 hover:bg-blue-100/50 text-blue-500 font-semibold text-2xl shadow-sm border border-white/50 backdrop-blur-md transition-transform active:scale-95"
+            data-type="operator"
+            data-action="divide">
+            /
+          </button>
+          <button
+            class="h-16 rounded-2xl bg-blue-100/30 hover:bg-blue-100/50 text-blue-500 font-semibold text-2xl shadow-sm border border-white/50 backdrop-blur-md transition-transform active:scale-95"
+            data-type="operator"
+            data-action="multiply">
+            *
+          </button>
+
+          <button
+            class="h-16 rounded-2xl bg-white/40 hover:bg-white/60 text-slate-700 text-2xl shadow-sm border border-white/60 backdrop-blur-md transition-transform active:scale-95"
+            data-type="number"
+            data-value="7">
+            7
+          </button>
+          <button
+            class="h-16 rounded-2xl bg-white/40 hover:bg-white/60 text-slate-700 text-2xl shadow-sm border border-white/60 backdrop-blur-md transition-transform active:scale-95"
+            data-type="number"
+            data-value="8">
+            8
+          </button>
+          <button
+            class="h-16 rounded-2xl bg-white/40 hover:bg-white/60 text-slate-700 text-2xl shadow-sm border border-white/60 backdrop-blur-md transition-transform active:scale-95"
+            data-type="number"
+            data-value="9">
+            9
+          </button>
+          <button
+            class="h-16 rounded-2xl bg-blue-100/30 hover:bg-blue-100/50 text-blue-500 font-semibold text-2xl shadow-sm border border-white/50 backdrop-blur-md transition-transform active:scale-95"
+            data-type="operator"
+            data-action="subtract">
+            -
+          </button>
+
+          <button
+            class="h-16 rounded-2xl bg-white/40 hover:bg-white/60 text-slate-700 text-2xl shadow-sm border border-white/60 backdrop-blur-md transition-transform active:scale-95"
+            data-type="number"
+            data-value="4">
+            4
+          </button>
+          <button
+            class="h-16 rounded-2xl bg-white/40 hover:bg-white/60 text-slate-700 text-2xl shadow-sm border border-white/60 backdrop-blur-md transition-transform active:scale-95"
+            data-type="number"
+            data-value="5">
+            5
+          </button>
+          <button
+            class="h-16 rounded-2xl bg-white/40 hover:bg-white/60 text-slate-700 text-2xl shadow-sm border border-white/60 backdrop-blur-md transition-transform active:scale-95"
+            data-type="number"
+            data-value="6">
+            6
+          </button>
+
+          <button
+            class="row-span-2 h-full rounded-2xl bg-blue-100/30 hover:bg-blue-100/50 text-blue-500 font-semibold text-2xl shadow-sm border border-white/50 backdrop-blur-md transition-transform active:scale-95 flex items-center justify-center"
+            data-type="operator"
+            data-action="add">
+            +
+          </button>
+
+          <button
+            class="h-16 rounded-2xl bg-white/40 hover:bg-white/60 text-slate-700 text-2xl shadow-sm border border-white/60 backdrop-blur-md transition-transform active:scale-95"
+            data-type="number"
+            data-value="1">
+            1
+          </button>
+          <button
+            class="h-16 rounded-2xl bg-white/40 hover:bg-white/60 text-slate-700 text-2xl shadow-sm border border-white/60 backdrop-blur-md transition-transform active:scale-95"
+            data-type="number"
+            data-value="2">
+            2
+          </button>
+          <button
+            class="h-16 rounded-2xl bg-white/40 hover:bg-white/60 text-slate-700 text-2xl shadow-sm border border-white/60 backdrop-blur-md transition-transform active:scale-95"
+            data-type="number"
+            data-value="3">
+            3
+          </button>
+
+          <button
+            class="col-span-2 h-16 rounded-2xl bg-white/40 hover:bg-white/60 text-slate-700 text-2xl shadow-sm border border-white/60 backdrop-blur-md transition-transform active:scale-95"
+            data-type="number"
+            data-value="0">
+            0
+          </button>
+          <button
+            class="h-16 rounded-2xl bg-white/40 hover:bg-white/60 text-slate-700 text-2xl shadow-sm border border-white/60 backdrop-blur-md transition-transform active:scale-95"
+            data-action="decimal">
+            .
+          </button>
+
+          <button
+            class="h-16 rounded-2xl bg-linear-to-b from-sky-400 to-blue-500 hover:to-blue-600 text-white font-semibold text-2xl shadow-lg shadow-blue-400/40 border border-white/20 transition-transform active:scale-95 flex items-center justify-center"
+            data-action="equals">
+            =
+          </button>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
