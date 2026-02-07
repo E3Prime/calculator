@@ -11,7 +11,7 @@ A sleek, responsive calculator application built with modern web technologies. I
 
 ## 🔗 Links
 
-- **Live Demo Link:**
+- **Live Demo Link:** https://e3prime.github.io/calculator
 
 ## 🧮 Calculator Showcase
 
